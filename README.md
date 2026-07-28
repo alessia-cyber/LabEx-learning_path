@@ -1,4 +1,4 @@
-# LabEx-learning_path
+# LabEx - Learning Path
 
 Documenting my journey through LabEx's interactive skill trees. This repository tracks progress, key takeaways, and real-world lab scenarios completed across diverse technical domains.
 
